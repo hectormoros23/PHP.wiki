@@ -3,11 +3,14 @@ Welcome to the PHP wiki!
 // Redireccion a otro fichero php
 
 <?php
-	if ($_POST['[nombre]']){
+
+	if ($_POST['[nombre]'])
+        {
 		header('Location:(nombre_fichero).php');
 	}
 	
-	else{
+	else
+        {
 		header('Location:(nombre fichero).php');
 	}	
 ?>
