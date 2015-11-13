@@ -17,21 +17,23 @@ Welcome to the PHP wiki!
 
 // Ejemplo Formulario
 
-<form action="resumen_alquiler.php" method="post">
+//<form action="resumen_alquiler.php" method="post">
 
-<h4>Nombre y Apellido<input type="text" name="nombre" required="required"> <input type="text" name="apellido" required="required">  </h4>
+//<h4>Nombre y Apellido<input type="text" name="nombre" required="required"> <input type="text" //name="apellido" required="required">  </h4>
 
-<h4> DNI <input type="text" name="DNI" required="required"></h4>
+//<h4> DNI <input type="text" name="DNI" required="required"></h4>
 
-<h4> Fecha de Nacimiento <input type="date" name="fechanac" required="required"></h4>
+//<h4> Fecha de Nacimiento <input type="date" name="fechanac" required="required"></h4>
 
-<h4> Años con el carnet de conducir <input type="number" name="numCarnet"  value="0" required="required"></h4>
+//<h4> Años con el carnet de conducir <input type="number" name="numCarnet"  value="0" required="required"></h4>
 
-<h4>Elige el numero de puertas:</h4>
-<select name="puertas">
-<option value="3">3 puertas</option>
-<option value="5"selected="selected">5 puertas</option>		
-</select>
+//<h4>Elige el numero de puertas:</h4>
+//<select name="puertas">
+//<option value="3">3 puertas</option>
+//<option value="5"selected="selected">5 puertas</option>		
+//</select>
+
+/*
 	
 <h4>Escoge el tipo de coche</h4>
 <input type="radio" name="radio1" value="Compacto" required="required">Compacto</br>
@@ -124,5 +126,6 @@ date_default_timezone_set('Europe/Madrid');
 	$dia_diferencia   = $diaActual - $diaNaci;  
 	if ($dia_diferencia < 0 || $mes_diferencia < 0){
 		$ano_diferencia--;
+*/
 }
 
